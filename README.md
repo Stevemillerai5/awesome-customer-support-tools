@@ -83,6 +83,7 @@ Below is the list of 100 customer support tools, each with a brief placeholder f
 | [DevRev](https://devrev.ai/) | Product-centric support and issue management for dev teams. |
 | [DiamanteDesk](https://www.diamantedesk.com/) | Open-source helpdesk built for eCommerce and CRM. |
 | [Docket](https://www.dockethq.com/) | Meeting and support collaboration tool. |
+| [DocsAlot](https://docsalot.dev/) | AI-powered knowledge base platform for customer support and self-service. |
 | [Document360](https://document360.com/) | Knowledge base software for self-service help. |
 | [Drift](https://www.drift.com/) | AI-powered conversational marketing and support platform. |
 | [Faveo Helpdesk](https://www.faveohelpdesk.com/) | Open-source ticketing and helpdesk software. |
