@@ -62,6 +62,7 @@ Below is the list of 100 customer support tools, each with a brief placeholder f
 | [Aivo](https://www.aivo.co/) | AI chatbot for omnichannel customer support. |
 | [Aisera](https://aisera.com/) | Generative AI support and ticketing automation for enterprises. |
 | [AI Chatbot CX](https://aichatbot.cx/) | End-to-end AI chatbot platform for customer service. |
+| [BaoChat](https://baochat.ai/en) | AI overseas customer reception workspace with source-grounded multilingual reply drafts and structured human handoff for cross-border teams. |
 | [BotStar](https://botstar.com/) | Visual chatbot builder for customer service and lead generation. |
 | [Botpress](https://botpress.com/) | Open-source conversational AI stack for developers. |
 | [Botsonic](https://botsonic.com/) | No-code AI chatbot builder for websites and SaaS tools. |
