@@ -68,6 +68,7 @@ Below is the list of 100 customer support tools, each with a brief placeholder f
 | [Botsify](https://botsify.com/) | Multilingual chatbot platform for websites, Messenger, and WhatsApp. |
 | [Brainfish](https://brainfi.sh/) | AI-powered knowledge base tool with instant answers. |
 | [ChatBot.com](https://www.chatbot.com/) | All-in-one live chat and chatbot solution for customer support. |
+| [ChatPine](https://chatpine.com/) | Answers visitor questions from reviewed FAQs and lets support staff take over in the same chat. |
 | [ChatSimple AI](https://chatsimple.ai/) | Fast, no-code AI chatbot for websites and WhatsApp. |
 | [Chatbees AI](https://chatbees.ai/) | Chatbot builder with multi-channel integration. |
 | [ChatThing AI](https://chatthing.ai/) | Easy-to-train GPT-powered chatbot for custom websites. |
